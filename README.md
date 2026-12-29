@@ -227,7 +227,7 @@ Whether it's discussing SQL, analysing datasets or collaborating on interesting 
 <div align="center">
 
 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=debojitmandal07@gmail.com" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/EMAIL-0D1B32?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+ <img src="https://img.shields.io/badge/GET_IN_TOUCH-142B50?style=for-the-badge&logo=gmail&logoColor=FFFFFF" />
 </a>
 <br/><br/>
 
