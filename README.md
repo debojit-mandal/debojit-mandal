@@ -206,13 +206,13 @@ Jamshedpur Co-operative College
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=080E20&title_color=8AB4F8&icon_color=A78BFA&text_color=DCE6F1&include_all_commits=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=debojit-mandal&show_icons=true&hide_border=true&bg_color=080E20&title_color=8AB4F8&icon_color=A78BFA&text_color=DCE6F1&include_all_commits=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=080E20&title_color=8AB4F8&text_color=DCE6F1" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=debojit-mandal&layout=compact&hide_border=true&bg_color=080E20&title_color=8AB4F8&text_color=DCE6F1" />
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=080E20&color=8AB4F8&line=7C83FD&point=FFFFFF&area=true&hide_border=true" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=debojit-mandal&bg_color=080E20&color=8AB4F8&line=7C83FD&point=FFFFFF&area=true&hide_border=true" />
 
 </div>
 
