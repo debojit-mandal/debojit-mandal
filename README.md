@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./assets/ghibli-header.jpg" alt="Sunlit morning Cartographer's Study watercolor header" />
+<img width="92%" src="./assets/ghibli-header-animated.svg" alt="Animated sunlit morning Cartographer's Study watercolor header" />
 
 <br/>
 
@@ -10,7 +10,11 @@
   <img width="88%" src="./assets/ghibli-title-light.svg" alt="Debojit Mandal — Data Analyst · SQL · GIS & Data Operations" />
 </picture>
 
-*Finding the story hidden in the data — turning everyday questions into clear, thoughtful insights.*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Lora&weight=500&size=20&duration=3200&pause=1400&color=A8C7A6&center=true&vCenter=true&width=640&lines=Finding+the+story+hidden+in+the+data.;3%2B+years+mapping+the+world+with+GIS+%26+QA.;Turning+raw+data+into+clear+SQL+%26+Power+BI+insights.;Always+curious.+Always+learning+something+new." />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Lora&weight=500&size=20&duration=3200&pause=1400&color=496C54&center=true&vCenter=true&width=640&lines=Finding+the+story+hidden+in+the+data.;3%2B+years+mapping+the+world+with+GIS+%26+QA.;Turning+raw+data+into+clear+SQL+%26+Power+BI+insights.;Always+curious.+Always+learning+something+new." />
+  <img src="https://readme-typing-svg.demolab.com?font=Lora&weight=500&size=20&duration=3200&pause=1400&color=496C54&center=true&vCenter=true&width=640&lines=Finding+the+story+hidden+in+the+data.;3%2B+years+mapping+the+world+with+GIS+%26+QA.;Turning+raw+data+into+clear+SQL+%26+Power+BI+insights.;Always+curious.+Always+learning+something+new." alt="Typing tagline" />
+</picture>
 
 <br/>
 
@@ -195,6 +199,14 @@ I’m always happy to meet people who enjoy learning, solving problems, and maki
 <br/><br/>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/debojit-mandal/debojit-mandal/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/debojit-mandal/debojit-mandal/output/github-contribution-grid-snake.svg" />
+  <img width="92%" alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/debojit-mandal/debojit-mandal/output/github-contribution-grid-snake.svg" />
+</picture>
+
+<br/>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/ghibli-signoff-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/ghibli-signoff-light.svg" />
   <img width="80%" src="./assets/ghibli-signoff-light.svg" alt="Exploring data. Finding patterns. Growing one insight at a time." />
@@ -202,16 +214,6 @@ I’m always happy to meet people who enjoy learning, solving problems, and maki
 
 <br/>
 
-<br/>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aiko-chan-ai/aiko-chan-ai/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aiko-chan-ai/aiko-chan-ai/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/aiko-chan-ai/aiko-chan-ai/output/github-contribution-grid-snake.svg">
-  </picture>
-</p>
-
-<img width="100%" src="./assets/ghibli-footer.jpg" alt="Starry night Cartographer's Study watercolor footer" />
+<img width="92%" src="./assets/ghibli-footer-animated.svg" alt="Animated starry night Cartographer's Study watercolor footer" />
 
 </div>
