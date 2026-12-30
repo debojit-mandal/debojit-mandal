@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./assets/ghibli-header.jpg" alt="Sunlit Ghibli countryside watercolor header" />
+<img width="100%" src="./assets/ghibli-header.jpg" alt="Sunlit morning Cartographer's Study watercolor header" />
 
 <br/>
 
@@ -30,11 +30,7 @@
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/ghibli-divider-flowers-dark.png" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/ghibli-divider-flowers.png" />
-  <img width="100%" src="./assets/ghibli-divider-flowers.png" alt="Watercolor wildflower meadow divider" />
-</picture>
+<img width="100%" src="./assets/ghibli-divider-compass.svg" alt="Animated cartographic compass route divider" />
 
 🌱 *Curiosity* &nbsp; · &nbsp; 📊 *Clarity* &nbsp; · &nbsp; 🧭 *Continuous learning*
 
@@ -206,6 +202,6 @@ I’m always happy to meet people who enjoy learning, solving problems, and maki
 
 <br/>
 
-<img width="100%" src="./assets/ghibli-footer.jpg" alt="Twilight coastal lanterns Ghibli watercolor footer" />
+<img width="100%" src="./assets/ghibli-footer.jpg" alt="Starry night Cartographer's Study watercolor footer" />
 
 </div>
