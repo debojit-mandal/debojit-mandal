@@ -202,6 +202,16 @@ I’m always happy to meet people who enjoy learning, solving problems, and maki
 
 <br/>
 
+<br/>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aiko-chan-ai/aiko-chan-ai/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aiko-chan-ai/aiko-chan-ai/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/aiko-chan-ai/aiko-chan-ai/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
+
 <img width="100%" src="./assets/ghibli-footer.jpg" alt="Starry night Cartographer's Study watercolor footer" />
 
 </div>
