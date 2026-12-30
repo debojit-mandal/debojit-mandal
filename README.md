@@ -64,17 +64,53 @@ Now I’m channeling that eye for detail into **Data Analytics & SQL** — explo
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,mysql,postgres,mongodb,git,github,vscode&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,mysql,postgres,mongodb,git,github,vscode&theme=light" />
-  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,mongodb,git,github,vscode&theme=light" alt="Python, MySQL, PostgreSQL, MongoDB, Git, GitHub, and VS Code" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python&theme=light" />
+  <img src="https://skillicons.dev/icons?i=python&theme=light" height="46" alt="Python" />
 </picture>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Excel-43866A?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" />
-<img src="https://img.shields.io/badge/Power%20BI-D2A647?style=for-the-badge&logo=powerbi&logoColor=white" alt="Power BI" />
-<img src="https://img.shields.io/badge/Power%20Query-57758A?style=for-the-badge&logo=microsoft&logoColor=white" alt="Power Query" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql&theme=light" />
+  <img src="https://skillicons.dev/icons?i=mysql&theme=light" height="46" alt="MySQL" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres&theme=light" />
+  <img src="https://skillicons.dev/icons?i=postgres&theme=light" height="46" alt="PostgreSQL" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb&theme=light" />
+  <img src="https://skillicons.dev/icons?i=mongodb&theme=light" height="46" alt="MongoDB" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git&theme=light" />
+  <img src="https://skillicons.dev/icons?i=git&theme=light" height="46" alt="Git" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=github&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=github&theme=light" />
+  <img src="https://skillicons.dev/icons?i=github&theme=light" height="46" alt="GitHub" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode&theme=light" />
+  <img src="https://skillicons.dev/icons?i=vscode&theme=light" height="46" alt="VS Code" />
+</picture>
+</br>
+<img src="https://img.shields.io/badge/SQL-496C54?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48ZWxsaXBzZSBjeD0iMTIiIGN5PSI1IiByeD0iOCIgcnk9IjMiLz48cGF0aCBkPSJNNCA1djZjMCAxLjcgMy42IDMgOCAzczgtMS4zIDgtM1Y1Ii8%2BPHBhdGggZD0iTTQgMTF2NmMwIDEuNyAzLjYgMyA4IDNzOC0xLjMgOC0zdi02Ii8%2BPC9zdmc%2B" alt="SQL" />
+<img src="https://img.shields.io/badge/Excel-43866A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xNCAySDZhMiAyIDAgMCAwLTIgMnYxNmEyIDIgMCAwIDAgMiAyaDEyYTIgMiAwIDAgMCAyLTJWOGwtNi02em0xLjQgMTdsLTIuMS0zLjRMMTEuMiAxOUg5LjNsMy00LjZMOS41IDEwaDEuOWwxLjkgMy4xTDE1LjIgMTBoMS44bC0yLjggNC40IDMgNC42aC0xLjh6TTEzIDlWMy41TDE4LjUgOUgxM3oiLz48L3N2Zz4%3D" alt="Microsoft Excel" />
+<img src="https://img.shields.io/badge/Power%20BI-C99D42?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxyZWN0IHg9IjMiIHk9IjEzIiB3aWR0aD0iNCIgaGVpZ2h0PSI4IiByeD0iMSIvPjxyZWN0IHg9IjEwIiB5PSI4IiB3aWR0aD0iNCIgaGVpZ2h0PSIxMyIgcng9IjEiLz48cmVjdCB4PSIxNyIgeT0iMyIgd2lkdGg9IjQiIGhlaWdodD0iMTgiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Power BI" />
+<img src="https://img.shields.io/badge/Power%20Query-57758A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTQgNmgxNiIvPjxwYXRoIGQ9Ik03IDEyaDEwIi8%2BPHBhdGggZD0iTTEwIDE4aDQiLz48L3N2Zz4%3D" alt="Power Query" />
 <img src="https://img.shields.io/badge/GIS%20%26%20Mapping-496C54?style=for-the-badge&logo=openstreetmap&logoColor=FFF8E8" alt="GIS and Mapping" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Data%20Visualization-A96F51?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTIxLjIgMTUuOUExMCAxMCAwIDEgMSA4IDIuOCIvPjxwYXRoIGQ9Ik0yMiAxMkExMCAxMCAwIDAgMCAxMiAydjEweiIvPjwvc3ZnPg%3D%3D" alt="Data Visualization" />
+<img src="https://img.shields.io/badge/EDA%20%26%20Trends-4E7A69?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTMgMTdsNi02IDQgNCA4LTgiLz48cGF0aCBkPSJNMTUgN2g2djYiLz48L3N2Zz4%3D" alt="EDA and Trend Analysis" />
+<img src="https://img.shields.io/badge/Data%20Validation-43866A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTIwIDZMOSAxN2wtNS01Ii8%2BPC9zdmc%2B" alt="Data Validation" />
+<img src="https://img.shields.io/badge/RCA%20%26%20QA-6D7E5E?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTEiIGN5PSIxMSIgcj0iNyIvPjxwYXRoIGQ9Ik0yMSAyMWwtNC4zLTQuMyIvPjxwYXRoIGQ9Ik0xMSA4djZNOCAxMWg2Ii8%2BPC9zdmc%2B" alt="Root Cause Analysis and QA" />
 
 </div>
 
