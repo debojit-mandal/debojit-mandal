@@ -1,170 +1,211 @@
 <div align="center">
 
-<img width="100%" src="./assets/ghibli-header.png" alt="Debojit Mandal — Data Analyst in the making" />
+<img width="100%" src="./assets/ghibli-header.jpg" alt="Sunlit Ghibli countryside watercolor header" />
 
 <br/>
 
-### 🌿 Finding the story hidden in the data
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ghibli-title-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/ghibli-title-light.svg" />
+  <img width="88%" src="./assets/ghibli-title-light.svg" alt="Debojit Mandal — Data Analyst · SQL · GIS & Data Operations" />
+</picture>
 
-Turning everyday questions into clear, thoughtful insights.
+*Finding the story hidden in the data — turning everyday questions into clear, thoughtful insights.*
 
 <br/>
 
 <a href="mailto:debojitmandal07@gmail.com">
- <img src="https://img.shields.io/badge/Email-Send%20a%20note-496C54?style=for-the-badge&logo=gmail&logoColor=FFF8E8" alt="Email Debojit" />
+  <img src="https://img.shields.io/badge/Email-Send%20a%20note-496C54?style=for-the-badge&logo=gmail&logoColor=FFF8E8" alt="Email Debojit" />
 </a>
 <a href="https://www.linkedin.com/in/debojit-07-mandal">
- <img src="https://img.shields.io/badge/LinkedIn-Let%27s%20connect-496C54?style=for-the-badge&logo=linkedin&logoColor=FFF8E8" alt="Debojit on LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-Let%27s%20connect-496C54?style=for-the-badge&logo=linkedin&logoColor=FFF8E8" alt="Debojit on LinkedIn" />
 </a>
 <a href="https://github.com/debojit-mandal">
- <img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-496C54?style=for-the-badge&logo=github&logoColor=FFF8E8" alt="Debojit's GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-496C54?style=for-the-badge&logo=github&logoColor=FFF8E8" alt="Debojit's GitHub" />
 </a>
 
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=debojit-mandal&label=VISITORS&color=78966B&style=flat" alt="Profile visitors" />
 
-</div>
+<br/>
 
-<div align="center">
-
-<img width="100%" src="./assets/ghibli-divider.png" alt="Ghibli wildflower divider" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ghibli-divider-flowers-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/ghibli-divider-flowers.png" />
+  <img width="100%" src="./assets/ghibli-divider-flowers.png" alt="Watercolor wildflower meadow divider" />
+</picture>
 
 🌱 *Curiosity* &nbsp; · &nbsp; 📊 *Clarity* &nbsp; · &nbsp; 🧭 *Continuous learning*
 
 </div>
 
+<br/>
+
 ## 🍃 A little about me
 
-Hello, I’m **Debojit Mandal**, based in **Pune, India**. After more than three years in corporate operations, data validation, quality assurance, and structured data classification, I’m building my next chapter in **Data Analytics**.
+Hello, I’m **Debojit Mandal**, based in **Pune, India**. I’m a Data Operations professional with **3+ years of experience** in geospatial technologies, data validation, map quality assurance, defect investigation, and Root Cause Analysis (RCA).
 
-I enjoy exploring a dataset, asking better questions, and making the findings easier to understand. Right now, I’m strengthening my skills through hands-on projects, SQL practice, data exploration, and dashboard development.
+Now I’m channeling that eye for detail into **Data Analytics & SQL** — exploring datasets, asking sharper questions, and turning raw records into clear dashboards and practical insights.
 
-- 🎯 Working toward Data Analyst and Business Intelligence opportunities
-- 🧰 Learning and building with SQL, Python, Excel, and Power BI
-- 🔎 Interested in data quality, business intelligence, visualisation, and practical problem-solving
-- 📍 Pune, India
+- 🎯 Seeking **Data Analyst**, **SQL**, and **BI / Data Operations** opportunities
+- 🧰 Building with **SQL**, **MySQL**, **Excel**, **Power BI**, and **Python**
+- 🗺️ Grounded in **GIS mapping**, data quality, road network analysis, and SME guidance
+- 📍 Pune, India &nbsp; · &nbsp; 🗣️ English, Hindi, Bengali
 
+<br/>
 <div align="center">
-<img width="100%" src="./assets/ghibli-divider.png" alt="Ghibli wildflower divider" />
+  <img width="100%" src="./assets/ghibli-divider-breeze.svg" alt="Animated botanical breeze divider" />
 </div>
+<br/>
 
 ## 🧰 My toolkit
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode&theme=light" alt="Python, MySQL, Git, GitHub, and VS Code" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,mysql,postgres,mongodb,git,github,vscode&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,mysql,postgres,mongodb,git,github,vscode&theme=light" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,mongodb,git,github,vscode&theme=light" alt="Python, MySQL, PostgreSQL, MongoDB, Git, GitHub, and VS Code" />
+</picture>
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/Excel-43866A?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" />
 <img src="https://img.shields.io/badge/Power%20BI-D2A647?style=for-the-badge&logo=powerbi&logoColor=white" alt="Power BI" />
-<img src="https://img.shields.io/badge/Tableau-57758A?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" />
-<img src="https://img.shields.io/badge/Google%20Sheets-43866A?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets" />
-<img src="https://img.shields.io/badge/Jupyter-AD7049?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
+<img src="https://img.shields.io/badge/Power%20Query-57758A?style=for-the-badge&logo=microsoft&logoColor=white" alt="Power Query" />
+<img src="https://img.shields.io/badge/GIS%20%26%20Mapping-496C54?style=for-the-badge&logo=openstreetmap&logoColor=FFF8E8" alt="GIS and Mapping" />
 
 </div>
+
+<br/>
 
 | 🌼 Area | 🪴 Skills |
 | --- | --- |
-| **SQL & databases** | Joins, subqueries, CTEs, window functions, stored procedures, views, triggers, aggregation, query optimisation, relational database design, and normalisation |
-| **Python** | Data manipulation and analytical scripting with functions, loops, and file handling; Pandas, NumPy, Matplotlib, and Seaborn |
-| **Spreadsheets** | Pivot Tables, XLOOKUP, VLOOKUP, INDEX-MATCH, conditional formatting, charts, and data validation |
-| **BI & visualisation** | Power Query, DAX, data modelling, interactive dashboards, Tableau reporting, and data storytelling |
-| **Analysis foundations** | Data cleaning, exploratory data analysis (EDA), descriptive statistics, probability, data quality, ETL fundamentals, KPI reporting, and analytical problem-solving |
-| **Tools & workflow** | MySQL, Git, GitHub, VS Code, and Jupyter Notebook |
+| **SQL & Databases** | SQL, MySQL (Joins, Subqueries, CTEs, Window Functions, Aggregate Functions), PostgreSQL, MongoDB |
+| **Data Analytics** | Data Cleaning, Data Validation, Data Transformation, Exploratory Data Analysis (EDA), Trend Analysis, Root Cause Analysis (RCA) |
+| **Spreadsheets & BI** | Microsoft Excel (Pivot Tables, VLOOKUP, XLOOKUP), Power BI, Power Query, Data Visualization |
+| **Programming** | Python |
+| **GIS & Mapping** | Geospatial Data Analysis, Road Network Analysis, Imagery Analysis, Map Quality Assurance |
+| **Tools & Workflow** | Git, GitHub, VS Code |
 
+<br/>
 <div align="center">
-<img width="100%" src="./assets/ghibli-divider.png" alt="Ghibli wildflower divider" />
+  <img width="100%" src="./assets/ghibli-divider-meadow.svg" alt="Animated wind ribbon meadow divider" />
 </div>
+<br/>
 
-## 🗺️ Projects in progress
+## 🗺️ Projects
 
-Small steps, useful questions, and insights that make sense beyond the spreadsheet.
+Small steps, real questions, and insights that make sense beyond the spreadsheet.
 
-### 🚲 Urban Mobility & Data Analysis
-Explore how mobility patterns change across locations and time.
+### 💸 Where Did My Salary Go? · *Personal Expense Analytics*
+An expense analytics project built to track income, expenses, savings, and everyday spending habits.
 
-**Tools:** SQL · Python · Pandas · Power BI  
-**Exploring:** data cleaning, geographic and temporal trends, and interactive dashboards
+**Tools:** SQL · MySQL · Excel · Power BI  
+**Focus:** Expense categorization, budget vs. actuals, savings rate, and monthly spending dashboards
 
-### 🌱 Personal Finance & Expense Analytics
-Build a clearer picture of spending habits and monthly budgets.
+### 🚦 The City Never Sleeps · *Urban Traffic Analytics*
+Exploring road network datasets, geographic patterns, and traffic trends through analytical queries and visual storytelling.
 
-**Tools:** SQL · Python · Power BI · Excel  
-**Exploring:** expense categories, budget versus actuals, spending trends, and financial dashboards
+**Tools:** SQL · MySQL · Excel · Power BI  
+**Focus:** Geospatial & temporal trends, congestion patterns, and clean interactive reporting
 
-### 🔍 SQL Business Analysis
-Use relational data to answer practical business questions.
+### 🔍 SQL Business Analysis · *In Practice*
+Using relational datasets to answer practical business questions with clean, readable queries.
 
 **Tools:** MySQL  
-**Exploring:** joins, subqueries, CTEs, window functions, aggregations, and query optimisation
+**Focus:** Joins, subqueries, CTEs, window functions, and aggregations
 
-> These projects are *in development*. I’ll add repository links here as each project is ready to share.
+> *Repository links will be added here as each project is published.*
 
+<br/>
 <div align="center">
-<img width="100%" src="./assets/ghibli-divider.png" alt="Ghibli wildflower divider" />
+  <img width="100%" src="./assets/ghibli-divider-breeze.svg" alt="Animated botanical breeze divider" />
 </div>
+<br/>
 
 ## 🌾 Experience
 
 ### Cognizant Technology Solutions
-**Senior Process Executive** · July 2023 – December 2026
+**Senior Process Executive – GIS Mapping & Cartography** · *July 2023 – December 2026*
 
-- Supported operational accuracy and process quality in a structured corporate environment.
-- Performed data validation and quality assurance against established guidelines.
-- Built strong habits in detail-oriented review, consistency, and problem-solving.
-- Collaborated with cross-functional teams to help maintain workflow efficiency.
+- Performed geospatial data validation, road network analysis, and map quality assurance across **EMEA, APAC, and AMER** regions on a global mapping platform.
+- Conducted imagery analysis, defect investigation, and **Root Cause Analysis (RCA)** to protect mapping accuracy.
+- Worked on complex road geometry and lane/signage attributes with strong attention to structured data quality.
+- Handled **SME responsibilities**, including process guidance, quality monitoring, complex query resolution, and team support.
 
-### Awign
-**Data Annotation & Content Classification · Gig Work** · February 2021 – July 2022
+### Awign Pvt. Ltd.
+**Data Classification Associate (Intern)** · *February 2021 – July 2022*
 
-- Reviewed video content and applied tags using predefined classification guidelines.
-- Helped organise and prepare data through structured content labelling.
-- Maintained consistency and accuracy across categorisation tasks.
+- Reviewed, processed, and categorized video content using predefined classification guidelines.
+- Maintained consistency and accuracy through systematic content validation.
 
-## 🎓 Education
+<br/>
 
-**Bachelor of Computer Applications (BCA)**  
-Jamshedpur Co-operative College · 2021
+## 🎓 Education & Certifications
 
+- **Bachelor of Computer Applications (BCA)** — Jamshedpur Co-Operative College, Kolhan University · *2021*
+- **Python for Everybody** — *Coursera*
+- **The Web Developer Bootcamp** — *Udemy*
+
+<br/>
 <div align="center">
-<img width="100%" src="./assets/ghibli-divider.png" alt="Ghibli wildflower divider" />
+  <img width="100%" src="./assets/ghibli-divider-meadow.svg" alt="Animated wind ribbon meadow divider" />
 </div>
+<br/>
 
 ## 🌤️ Around GitHub
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=debojit-mandal&show_icons=true&hide_border=true&bg_color=FBF7EA&title_color=183D35&text_color=2F483E&icon_color=496C54" alt="GitHub contribution statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=debojit-mandal&layout=compact&hide_border=true&bg_color=FBF7EA&title_color=183D35&text_color=2F483E" alt="Most used programming languages" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=debojit-mandal&show_icons=true&hide_border=true&bg_color=161B22&title_color=E5C06F&text_color=C9D6CA&icon_color=8CB594" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=debojit-mandal&show_icons=true&hide_border=true&bg_color=FBF7EA&title_color=183D35&text_color=2F483E&icon_color=496C54" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=debojit-mandal&show_icons=true&hide_border=true&bg_color=FBF7EA&title_color=183D35&text_color=2F483E&icon_color=496C54" alt="GitHub contribution statistics" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=debojit-mandal&layout=compact&hide_border=true&bg_color=161B22&title_color=E5C06F&text_color=C9D6CA" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=debojit-mandal&layout=compact&hide_border=true&bg_color=FBF7EA&title_color=183D35&text_color=2F483E" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=debojit-mandal&layout=compact&hide_border=true&bg_color=FBF7EA&title_color=183D35&text_color=2F483E" alt="Most used programming languages" />
+</picture>
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=debojit-mandal&bg_color=FBF7EA&color=496C54&line=4B8064&point=D9B879&area_color=D9B879&hide_border=true" alt="GitHub activity graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=debojit-mandal&bg_color=161B22&color=A8C7A6&line=8CB594&point=E5C06F&area=true&area_color=2D4438&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=debojit-mandal&bg_color=FBF7EA&color=496C54&line=4B8064&point=D9B879&area=true&area_color=D9B879&hide_border=true" />
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=debojit-mandal&bg_color=FBF7EA&color=496C54&line=4B8064&point=D9B879&area=true&area_color=D9B879&hide_border=true" alt="GitHub activity graph" />
+</picture>
 
 </div>
 
+<br/>
 <div align="center">
-<img width="100%" src="./assets/ghibli-divider.png" alt="Ghibli wildflower divider" />
+  <img width="100%" src="./assets/ghibli-divider-lantern.svg" alt="Animated twilight lantern divider" />
 </div>
+<br/>
 
 ## ☕ Say hello
 
-I’m always happy to meet people who enjoy learning, solving problems, and making data more useful. If you’d like to talk about analytics, SQL, a project, or an opportunity, feel free to reach out.
+I’m always happy to meet people who enjoy learning, solving problems, and making data more useful. If you’d like to talk about analytics, SQL, GIS data, a project, or an opportunity, feel free to reach out.
 
 <div align="center">
 
 <a href="mailto:debojitmandal07@gmail.com">
- <img src="https://img.shields.io/badge/Let%27s%20talk-496C54?style=for-the-badge&logo=gmail&logoColor=FFF8E8" alt="Email Debojit" />
+  <img src="https://img.shields.io/badge/Let%27s%20talk-496C54?style=for-the-badge&logo=gmail&logoColor=FFF8E8" alt="Email Debojit" />
 </a>
 
 <br/><br/>
 
-Exploring data. Finding patterns. Growing one insight at a time. 🌱
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ghibli-signoff-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/ghibli-signoff-light.svg" />
+  <img width="80%" src="./assets/ghibli-signoff-light.svg" alt="Exploring data. Finding patterns. Growing one insight at a time." />
+</picture>
 
-<br/><br/>
+<br/>
 
-<img width="100%" src="./assets/ghibli-footer.png" alt="Ghibli twilight lantern footer" />
+<img width="100%" src="./assets/ghibli-footer.jpg" alt="Twilight coastal lanterns Ghibli watercolor footer" />
 
 </div>
