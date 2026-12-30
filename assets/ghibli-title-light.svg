@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 128" width="900" height="128" role="img" aria-label="Debojit Mandal — Data Analyst, SQL, GIS and Data Operations">
+  <defs>
+    <linearGradient id="ruleGradL" gradientUnits="userSpaceOnUse" x1="210" y1="74" x2="690" y2="74">
+      <stop offset="0%" stop-color="#496C54" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#496C54" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#C89E4C" stop-opacity="0.85"/>
+      <stop offset="72%" stop-color="#496C54" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#496C54" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E5BF6A" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#E5BF6A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Subtle drifting pollen & dandelion motes -->
+  <g>
+    <circle cx="155" cy="48" r="2.2" fill="#C9A255" opacity="0.5">
+      <animate attributeName="cy" values="62;26;62" dur="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="155;172;155" dur="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.65;0.1" dur="7.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="215" cy="86" r="1.7" fill="#6F9471" opacity="0.45">
+      <animate attributeName="cy" values="92;42;92" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="215;238;215" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.55;0" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="720" cy="44" r="2.4" fill="#C9A255" opacity="0.5">
+      <animate attributeName="cy" values="56;22;56" dur="8.2s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="720;702;720" dur="8.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.7;0.15" dur="8.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="768" cy="78" r="1.8" fill="#6F9471" opacity="0.45">
+      <animate attributeName="cy" values="88;40;88" dur="6.8s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="768;748;768" dur="6.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.6;0" dur="6.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Drifting Ghibli leaf (left) -->
+    <g transform="translate(115, 58)">
+      <path d="M0,0 C8,-9 20,-7 24,2 C15,8 5,8 0,0 Z" fill="#7FA072" opacity="0.72">
+        <animateTransform attributeName="transform" type="translate" values="0,0;18,-8;34,6;12,12;0,0" dur="10s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="rotate" values="-14 12 0;16 12 0;-14 12 0" dur="6.5s" repeatCount="indefinite" additive="sum"/>
+      </path>
+    </g>
+
+    <!-- Drifting Ghibli petal/leaf (right) -->
+    <g transform="translate(768, 38)">
+      <path d="M0,0 C-7,-8 -18,-6 -21,2 C-12,7 -4,7 0,0 Z" fill="#90AD7C" opacity="0.68">
+        <animateTransform attributeName="transform" type="translate" values="0,0;-16,10;-30,-2;-10,-8;0,0" dur="11s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="rotate" values="12 -10 0;-15 -10 0;12 -10 0" dur="7.2s" repeatCount="indefinite" additive="sum"/>
+      </path>
+    </g>
+  </g>
+
+  <!-- Soft golden halo behind title center -->
+  <ellipse cx="450" cy="48" rx="190" ry="30" fill="url(#glowL)" opacity="0.35">
+    <animate attributeName="opacity" values="0.22;0.42;0.22" dur="6s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- Name -->
+  <text x="450" y="54" text-anchor="middle"
+        font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif"
+        font-size="44" font-weight="600" letter-spacing="2.5" fill="#1E3D33">
+    Debojit Mandal
+  </text>
+
+  <!-- Ornamental divider line with center diamond sprout -->
+  <line x1="210" y1="74" x2="690" y2="74" stroke="url(#ruleGradL)" stroke-width="1.5" stroke-linecap="round"/>
+  <g transform="translate(450, 74)">
+    <path d="M0,-5 L4.5,0 L0,5 L-4.5,0 Z" fill="#C9A255" opacity="0.9">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="4.2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Subtitle -->
+  <text x="450" y="102" text-anchor="middle"
+        font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif"
+        font-size="16" font-weight="500" letter-spacing="2.2" fill="#496C54">
+    DATA ANALYST  ·  SQL  ·  GIS &amp; DATA OPERATIONS
+  </text>
+</svg>
